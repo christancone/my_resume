@@ -1,0 +1,11 @@
+%====================
+% AVCCT-HCD
+%====================
+\subsection{{\href{https://github.com/christancone/AVCCT-HCD}{AVCCT-HCD: Harmful Content Detection in Short Videos}}}
+\begin{zitemize}
+    \item Multi-label classification of harmful content (Adult, Suicide, Violent, Neutral) with a safety-first constraint of Recall $\geq$90\% for Suicide \& Violent classes
+    \item Designed two-stage cascaded bi-directional cross-attention architecture for progressive audio-video fusion using frozen VideoMAE + AST feature extractors
+    \item Implemented 5-fold cross-validation with stratification, Wilcoxon + Bonferroni statistical tests, and comprehensive ablation studies
+    \item Built production-ready, modular, and reproducible pipeline with Docker, ONNX, and TorchScript export support
+\end{zitemize}
+\techstack{PyTorch, PyTorch Lightning, Transformers, OpenCV, Librosa, FFmpeg, Docker, ONNX}
