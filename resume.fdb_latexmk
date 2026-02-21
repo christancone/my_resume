@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1771670371.31514 "resume.tex" "resume.pdf" "resume" 1771670372.85221 0
+["pdflatex"] 1771695521.92989 "d:/work/resumes/fiscal.ai cv/resume.tex" "resume.pdf" "resume" 1771695523.59618 0
   "C:/Users/rajak/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1771670050 160601 9d280b3506905f641504800ae4d094ab ""
   "C:/Users/rajak/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ectt0900.pk" 1771669539 17512 3b9756a0a2c2649cd8892cd70b8ffcfb ""
   "C:/Users/rajak/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1771665523 13333487 3e555ac6f87de844f8a71f7debd0d90b ""
@@ -119,15 +119,18 @@
   "C:/Users/rajak/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
   "TLCresume.sty" 1771670355 1898 0355ec00a61fac0a638821b5fd36abc8 ""
   "_header.tex" 1771664436 912 60cd421a781b14b153fb60f178346334 ""
-  "resume.aux" 1771670372 2757 20c0b0d6823a3e3357425912e8e82cb1 "pdflatex"
-  "resume.out" 1771670372 3863 9681a2f3c0aa6350db1044a5d7f10b78 "pdflatex"
-  "resume.tex" 1771670198 857 70e7a852f80f7832ea7c8af3fbabe8a8 ""
+  "d:/work/resumes/fiscal.ai cv/resume.tex" 1771672385 972 b966c7e8eb75be4da6777244f45175a0 ""
+  "resume.aux" 1771695523 3445 b00c1c182878568e3b9aa7c97f810a44 "pdflatex"
+  "resume.out" 1771695523 4453 d2633d0b6cad5735eb756e2296ff5f1d "pdflatex"
+  "resume.tex" 1771672385 972 b966c7e8eb75be4da6777244f45175a0 ""
+  "sections/activities.tex" 1771672089 756 286cd98ea093f6603811b9735ed61de9 ""
+  "sections/certifications.tex" 1771671970 769 cccc5f077c115bc061c8c23a1b5d90dd ""
   "sections/education.tex" 1771669535 151 211c77f4e072cd3ccb9bbd98d88175a8 ""
-  "sections/experience.tex" 1771670049 4321 3f40a390d7d4e26881810ed70c53536e ""
+  "sections/experience.tex" 1771694955 4627 308adcffe2774a4df7084707920570d8 ""
   "sections/objective.tex" 1771669484 466 b92dc281892a158bcb7f8c4a7b2ccaaa ""
-  "sections/projects.tex" 1771670044 2794 80f6daa974a606086d0020143aaf39d0 ""
+  "sections/projects.tex" 1771671878 2934 5a90e2ac36fc6057491962e302340833 ""
   "sections/research.tex" 1771669532 898 71d5e3ce057bd7cfd633032c02eb2e0e ""
-  "sections/skills.tex" 1771669596 789 8ed57b18c11c5af693d9c08ad8e38754 ""
+  "sections/skills.tex" 1771695520 945 9d39fafa7d398f6a677a94dd478afc3f ""
   (generated)
   "resume.aux"
   "resume.log"

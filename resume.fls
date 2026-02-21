@@ -1,6 +1,6 @@
-PWD D:\work\resumes\fiscal.ai cv
+PWD d:\work\resumes\fiscal.ai cv
 INPUT C:\Users\rajak\AppData\Local\MiKTeX\miktex\data\le\pdftex\pdflatex.fmt
-INPUT resume.tex
+INPUT d:\work\resumes\fiscal.ai cv\resume.tex
 OUTPUT resume.log
 INPUT C:\Users\rajak\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
 INPUT C:\Users\rajak\AppData\Local\Programs\MiKTeX\tex\latex\base\article.cls
@@ -278,11 +278,22 @@ INPUT .\sections\research.tex
 INPUT .\sections\research.tex
 INPUT .\sections\research.tex
 INPUT sections\research.tex
+INPUT .\sections\activities.tex
+INPUT .\sections\activities.tex
+INPUT .\sections\activities.tex
+INPUT .\sections\activities.tex
+INPUT sections\activities.tex
 INPUT .\sections\education.tex
 INPUT .\sections\education.tex
 INPUT .\sections\education.tex
 INPUT .\sections\education.tex
 INPUT sections\education.tex
+INPUT C:\Users\rajak\AppData\Local\Programs\MiKTeX\fonts\tfm\adobe\sourcesanspro\SourceSansPro-Regular-tlf-t1.tfm
+INPUT .\sections\certifications.tex
+INPUT .\sections\certifications.tex
+INPUT .\sections\certifications.tex
+INPUT .\sections\certifications.tex
+INPUT sections\certifications.tex
 INPUT resume.aux
 INPUT .\resume.out
 INPUT .\resume.out
